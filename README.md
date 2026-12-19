@@ -2,12 +2,12 @@
 
 **Senior Flutter Developer & Full-Stack Engineer** · Addis Ababa, Ethiopia
 
-I build secure fintech apps in Flutter, the cloud infrastructure behind them, and Odoo 18 ERP systems localized for Ethiopian businesses.
+I build secure fintech apps in Flutter, the cloud infrastructure behind them, and Odoo 18/19 ERP systems localized for Ethiopian businesses.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mire8.github.io-0d1020?style=flat-square)](https://mire8.github.io/)
 [![CV](https://img.shields.io/badge/CV-printable-e0a93b?style=flat-square)](https://mire8.github.io/cv.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mihretab--melak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mihretab-melak)
-[![Odoo](https://img.shields.io/badge/Odoo%2018-Certified-714B67?style=flat-square&logo=odoo&logoColor=white)](https://www.odoo.com/profile/user/9392843)
+[![Odoo](https://img.shields.io/badge/Odoo%2018%20%26%2019-Certified-714B67?style=flat-square&logo=odoo&logoColor=white)](https://www.odoo.com/profile/user/9392843)
 [![Email](https://img.shields.io/badge/Email-mihretab8melak%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mihretab8melak@gmail.com)
 
 ---
@@ -29,7 +29,7 @@ Bloc · Riverpod · Provider · GetX · WebSockets
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **ERP & Design** &nbsp;
-![Odoo](https://img.shields.io/badge/Odoo%2018-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo%2018%20%26%2019-714B67?style=flat-square&logo=odoo&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 Widgetbook
 
@@ -42,7 +42,7 @@ Widgetbook
 | Where | Role | Highlights |
 |---|---|---|
 | **TEFER** · 2022 – now | Senior Flutter Developer | AI-powered fintech app, `$2M+` processed, `-25%` fraud risk via ML credit scoring; legacy banking apps migrated to Flutter (`-40%` dev overhead) |
-| **Odoo Ethiopian localization** · now | Odoo Developer | Odoo 18 for Ethiopian tax and commercial rules, DB migrations, Ministry of Revenue e-tax API |
+| **Odoo Ethiopian localization** · now | Odoo Developer | Odoo 18/19 for Ethiopian tax and commercial rules, DB migrations, Ministry of Revenue e-tax API |
 | **Safaricom Ethiopia · M-Pesa** · 2023 – 2024 | Senior Application Developer | Real-time mobile money in Flutter + Firestore for `5M+` users; biometric sign-in (`-25%` fraud) |
 | **Chapa** · 2022 | Senior Application Developer | Payment gateway APIs for `200+` businesses; settlement `24h → <5 min` |
 | **PalmPay** · 2022 – 2023 | Application Developer | Unified Android + iOS merchant apps into one Flutter codebase (`+35%` release speed) |
@@ -54,6 +54,7 @@ Client code is private. Case studies, architecture notes and app screens are on 
 
 ### 🏅 Certifications
 
+- **Odoo 19 Functional** — Odoo S.A., n°0001287739 (Dec 2026) · [verify](https://www.odoo.com/profile/user/9392843)
 - **Odoo 18 Functional** — Odoo S.A., n°0000984910 · [verify](https://www.odoo.com/profile/user/9392843)
 - **Google Associate Android Developer** — 2023
 - **Microsoft Azure Administrator Associate (AZ-104)**
