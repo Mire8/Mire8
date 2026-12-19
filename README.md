@@ -2,7 +2,7 @@
 
 **Senior Flutter Developer & Full-Stack Engineer** · Addis Ababa, Ethiopia
 
-I build secure fintech apps in Flutter, the cloud infrastructure behind them, and Odoo 18/19 ERP systems localized for Ethiopian businesses.
+I build fast, secure fintech apps in Flutter, the cloud infrastructure behind them, and Odoo 18/19 ERP systems localized for Ethiopian businesses.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mire8.github.io-0d1020?style=flat-square)](https://mire8.github.io/)
 [![CV](https://img.shields.io/badge/CV-printable-e0a93b?style=flat-square)](https://mire8.github.io/cv.html)
@@ -41,12 +41,11 @@ Widgetbook
 
 | Where | Role | Highlights |
 |---|---|---|
-| **TEFER** · 2022 – now | Senior Flutter Developer | AI-powered fintech app, `$2M+` processed, `-25%` fraud risk via ML credit scoring; legacy banking apps migrated to Flutter (`-40%` dev overhead) |
-| **Odoo Ethiopian localization** · now | Odoo Developer | Odoo 18/19 for Ethiopian tax and commercial rules, DB migrations, Ministry of Revenue e-tax API |
-| **Safaricom Ethiopia · M-Pesa** · 2023 – 2024 | Senior Application Developer | Real-time mobile money in Flutter + Firestore for `5M+` users; biometric sign-in (`-25%` fraud) |
-| **Chapa** · 2022 | Senior Application Developer | Payment gateway APIs for `200+` businesses; settlement `24h → <5 min` |
-| **PalmPay** · 2022 – 2023 | Application Developer | Unified Android + iOS merchant apps into one Flutter codebase (`+35%` release speed) |
-| **Et-Switch & PaywayET** · 2024 | Cloud Engineer | AWS + Azure infra for Ethiopia's national payment platform, `98%` uptime |
+| **Twinkle PLC** · 2025 – 2026 | CTO | Led technology direction and built **Tarik**, a Flutter short-episode streaming app with HLS streaming, per-episode progress, and offline downloads |
+| **Twinkle PLC** · 2025 – 2026 | Odoo Developer | Adapted Odoo 18/19 ERP to Ethiopian tax and commercial rules, DB migrations, and Ministry of Revenue e-tax API studies (`17,888 XP`, Living Legend) |
+| **Omotic PLC** · 2025 | Odoo Integration Developer | Built Python/XML Odoo payment provider modules integrating **M-Pesa** and **Chapa** webhooks with automated invoice reconciliation |
+| **TEFER** · 2022 – 2024 | Senior Flutter Developer | AI-powered fintech app (`$2M+` processed, `-25%` fraud risk via ML credit scoring); migrated legacy banking apps to Flutter (`-40%` dev overhead, `+35%` UI/UX performance) |
+| **CleverCoolingSolutions** · 2020 – 2022 | Web & Graphic Designer | Interactive Figma prototypes, revamped HTML/CSS/JS websites for load speed and SEO, and WordPress sites |
 
 Client code is private. Case studies, architecture notes and app screens are on the **[portfolio](https://mire8.github.io/)**.
 
@@ -54,10 +53,5 @@ Client code is private. Case studies, architecture notes and app screens are on 
 
 ### 🏅 Certifications
 
-- **Odoo 19 Functional** — Odoo S.A., n°0001287739 (Dec 2026) · [verify](https://www.odoo.com/profile/user/9392843)
-- **Odoo 18 Functional** — Odoo S.A., n°0000984910 · [verify](https://www.odoo.com/profile/user/9392843)
-- **Google Associate Android Developer** — 2023
-- **Microsoft Azure Administrator Associate (AZ-104)**
-- **ALX Africa Pro-Dev**
-- **Flutter & Dart Advanced Development** — Udacity (in progress)
-- B.Sc. Computer Science — Unity University (in progress)
+- **Odoo 19 Functional** — Odoo S.A., n°0001287739 (Dec 19, 2026) · [PDF](certificates/odoo-19-functional-certification.pdf) · [verify](https://www.odoo.com/profile/user/9392843)
+- **Odoo 18 Functional** — Odoo S.A., n°0000984910 (Dec 26, 2025 · 17,888 XP, Living Legend) · [verify](https://www.odoo.com/profile/user/9392843)
