@@ -53,6 +53,7 @@ Client code is private. Case studies, architecture notes and app screens are on 
 
 ### 🏅 Certifications
 
+- **Google Certified Associate Android Developer** — Google Developers, Certificate #2255 (issued 29 Jun 2021 · valid through 29 Jun 2024) · [Certificate PDF](certificates/google-associate-android-developer-2255.pdf)
 - **Odoo 19 Functional** — Odoo S.A., n°0001287739 (Dec 19, 2026) · [Certificate PDF](certificates/odoo-19-functional-certification.pdf) · [Verify on Odoo](https://www.odoo.com/slides/odoo-19-functional-certification-502) · [Odoo profile](https://www.odoo.com/profile/user/9392843)
 - **Odoo 18 Functional** — Odoo S.A., n°0000984910 (Dec 26, 2025 · 17,888 XP, Living Legend) · [Certificate PDF](certificates/odoo-18-functional-certification.pdf) · [Verify on Odoo](https://www.odoo.com/slides/odoo-18-functional-certification-442) · [Odoo profile](https://www.odoo.com/profile/user/9392843)
 
