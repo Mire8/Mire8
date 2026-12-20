@@ -17,8 +17,7 @@ I build fintech products and mobile apps with Flutter, integrate payment systems
 
 | Organization | Role | Highlights |
 |---|---|---|
-| **Twinkle PLC** · 2025–2026 | CTO | Led technology direction and built **Tarik**, a Flutter short-episode streaming app with HLS streaming, per-episode progress, and offline downloads. |
-| **Twinkle PLC** · 2025–2026 | Odoo Developer | Adapted Odoo 18/19 to Ethiopian tax and commercial rules; worked on database migrations and Ministry of Revenue e-tax API studies. |
+| **Twinkle PLC** · 2025–2026 | CTO & Odoo Developer | Led technology direction and built **Tarik**, a Flutter short-episode streaming app with HLS streaming, per-episode progress, and offline downloads. Also adapted Odoo 18/19 to Ethiopian tax and commercial rules, worked on database migrations, and studied Ministry of Revenue e-tax API integration. |
 | **Omotic PLC** · 2025 | Odoo Integration Developer | Built Python/XML Odoo payment provider modules for M-Pesa and Chapa webhooks with automated invoice reconciliation. |
 | **TEFER** · 2022–2024 | Senior Flutter Developer | Contributed to an AI-powered fintech app that processed $2M+ and reduced fraud risk by 25% through ML credit scoring; migrated banking apps to Flutter, reducing development overhead by 40% and improving UI/UX performance by 35%. |
 | **CleverCoolingSolutions** · 2020–2022 | Web & Graphic Designer | Created Figma prototypes and improved HTML/CSS/JS and WordPress websites for speed and SEO. |
