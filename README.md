@@ -34,6 +34,6 @@ I build fintech products and mobile apps with Flutter, integrate payment systems
 
 - **Odoo 19 Functional** — Odoo S.A. · [Certificate](certificates/odoo-19-functional-certification.pdf) · [Verify](https://www.odoo.com/slides/odoo-19-functional-certification-502)
 - **Odoo 18 Functional** — Odoo S.A. · [Certificate](certificates/odoo-18-functional-certification.pdf) · [Verify](https://www.odoo.com/slides/odoo-18-functional-certification-442)
-- **Google Certified Associate Android Developer** — Google Developers · Certificate #2255 · Valid through 29 Jun 2024
+- **Google Certified Associate Android Developer** — Google Developers · Certificate #2255 · Issued 29 Jun 2021 · Valid through 29 Jun 2024 · [View certificate](certificates/google-associate-android-developer-2255.pdf)
 
 More details, case studies, architecture notes, and app screens: **[mire8.github.io](https://mire8.github.io/)**.
