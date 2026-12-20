@@ -13,6 +13,13 @@ I build fintech products and mobile apps with Flutter, integrate payment systems
 - **Odoo ERP:** Odoo 18/19 implementation, localization for Ethiopian tax and commercial workflows, and data migrations.
 - **Product engineering:** From architecture and cloud infrastructure to performance, security, and delivery.
 
+## Featured projects
+
+- **[Odoo certification & tutorial workspace](https://github.com/Mire8/odoo-certification):** Versioned study notes and tutorial implementations across Odoo 16–19, plus a Docker-based local environment.
+- **[medb — Ethiopian sports & casino UI concept](https://github.com/Mire8/medb):** React/TypeScript interface prototype with sports, dashboard, and bet-slip experiences. Sample UI only; not a live wagering service.
+- **[Portfolio and CV](https://mire8.github.io/):** Selected work, certifications, case studies, and a printable CV.
+- **[mini-flix](https://github.com/Mire8/mini-flix):** Expo Router / React Native starter scaffold; early-stage, not yet a streaming app.
+
 ## Selected work
 
 | Organization | Role | Highlights |
