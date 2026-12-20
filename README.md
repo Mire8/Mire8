@@ -1,12 +1,12 @@
 # Hi, I'm Mihretab Melak 👋
 
-**Senior Flutter Developer & Full-Stack Engineer** · Addis Ababa, Ethiopia
+**Developer · Addis Ababa · Fintech, ERP & Certified Odoo v18/19**
 
 I build fast, secure fintech apps in Flutter, the cloud infrastructure behind them, and Odoo 18/19 ERP systems localized for Ethiopian businesses.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mire8.github.io-0d1020?style=flat-square)](https://mire8.github.io/)
 [![CV](https://img.shields.io/badge/CV-printable-e0a93b?style=flat-square)](https://mire8.github.io/cv.html)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mihretab--melak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mihretab-melak)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mihretabm-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mihretabm)
 [![Odoo](https://img.shields.io/badge/Odoo%2018%20%26%2019-Certified-714B67?style=flat-square&logo=odoo&logoColor=white)](https://www.odoo.com/profile/user/9392843)
 [![Email](https://img.shields.io/badge/Email-mihretab8melak%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mihretab8melak@gmail.com)
 
@@ -53,5 +53,8 @@ Client code is private. Case studies, architecture notes and app screens are on 
 
 ### 🏅 Certifications
 
-- **Odoo 19 Functional** — Odoo S.A., n°0001287739 (Dec 19, 2026) · [PDF](certificates/odoo-19-functional-certification.pdf) · [verify](https://www.odoo.com/profile/user/9392843)
-- **Odoo 18 Functional** — Odoo S.A., n°0000984910 (Dec 26, 2025 · 17,888 XP, Living Legend) · [verify](https://www.odoo.com/profile/user/9392843)
+- **Odoo 19 Functional** — Odoo S.A., n°0001287739 (Dec 19, 2026) · [Certificate PDF](certificates/odoo-19-functional-certification.pdf) · [Verify on Odoo](https://www.odoo.com/slides/odoo-19-functional-certification-502) · [Odoo profile](https://www.odoo.com/profile/user/9392843)
+- **Odoo 18 Functional** — Odoo S.A., n°0000984910 (Dec 26, 2025 · 17,888 XP, Living Legend) · [Certificate PDF](certificates/odoo-18-functional-certification.pdf) · [Verify on Odoo](https://www.odoo.com/slides/odoo-18-functional-certification-442) · [Odoo profile](https://www.odoo.com/profile/user/9392843)
+
+[![Odoo 19 Functional Certification](certificates/odoo-19-functional-certification.jpg)](certificates/odoo-19-functional-certification.pdf)
+[![Odoo 18 Functional Certification](certificates/odoo-18-functional-certification.jpg)](certificates/odoo-18-functional-certification.pdf)
