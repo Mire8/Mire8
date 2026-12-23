@@ -18,7 +18,6 @@ Most of my work is in the middle, with someone paying on a phone and an accounta
 
 ## On GitHub
 
-- [odoo-certification](https://github.com/Mire8/odoo-certification): my study notes and tutorial code for Odoo 16 to 19, with a Docker setup to run it.
 - [medb](https://github.com/Mire8/medb): a sports betting interface in React and TypeScript. Sample screens only, it takes no bets.
 
 ## What I work with
