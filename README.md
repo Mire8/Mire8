@@ -1,4 +1,6 @@
-<a href="https://mire8.github.io/mihretab-melak/"><img src="header.png" width="100%" alt="Mihretab Melak. I build phone apps, and I get Odoo to work the way business works here in Addis."></a>
+<a href="https://mire8.github.io/mihretab-melak/"><img src="header.png" width="100%" alt="Mihretab Melak"></a>
+
+I build phone apps, and I get Odoo to work the way business works here in Addis.
 
 Most of my work is in the middle, with someone paying on a phone and an accountant having to find that money later on. I'm looking for a Flutter or Odoo job, remote or in Addis Ababa.
 
