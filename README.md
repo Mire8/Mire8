@@ -1,18 +1,18 @@
-<a href="https://mire8.github.io/mihretab-melak/"><img src="header.png" width="100%" alt="Mihretab Melak"></a>
+<a href="https://mire8.github.io/"><img src="header.png" width="100%" alt="Mihretab Melak"></a>
 
 I build phone apps, and I get Odoo to work the way business works here in Addis.
 
 Most of my work is in the middle, with someone paying on a phone and an accountant having to find that money later on. I'm looking for a Flutter or Odoo job, remote or in Addis Ababa.
 
-**[See my website](https://mire8.github.io/mihretab-melak/)**, connect on [LinkedIn](https://www.linkedin.com/in/mihretabm) or write to [mihretab8melak@gmail.com](mailto:mihretab8melak@gmail.com).
+**[See my website](https://mire8.github.io/)**, read [my CV](https://mire8.github.io/cv/), connect on [LinkedIn](https://www.linkedin.com/in/mihretabm) or write to [mihretab8melak@gmail.com](mailto:mihretab8melak@gmail.com).
 
 ## Work
 
 | | What I did | When |
 |---|---|---|
-| **M-Pesa and Chapa in Odoo**<br>Omotic PLC | Two payment modules in Python and XML. They check each payment, post it in Accounting and match it to the invoice or the order. | 2025 |
-| **Tarik**<br>Twinkle PLC | A Flutter streaming app for series with episodes under ten minutes. I was CTO and wrote the app. | 2025 |
-| **Odoo 18 for Ethiopia**<br>Twinkle PLC | Tax codes, invoices, commercial rules and moving the old databases over. | 2025 to 2026 |
+| **[M-Pesa and Chapa in Odoo](https://mire8.github.io/payments/)**<br>Omotic PLC | Two payment modules in Python and XML. They check each payment, post it in Accounting and match it to the invoice or the order. | 2025 |
+| **[Tarik](https://mire8.github.io/tarik/)**<br>Twinkle PLC | A Flutter streaming app for series with episodes under ten minutes. I was CTO and wrote the app. | 2025 |
+| **[Odoo 18 for Ethiopia](https://mire8.github.io/odoo/)**<br>Twinkle PLC | Tax codes, invoices, commercial rules and moving the old databases over. | 2025 to 2026 |
 | **Credit scoring app**<br>Tefer | Senior Flutter developer. Sign-in with Auth0 and automatic releases to both app stores. | 2022 to 2024 |
 | **Websites and Figma prototypes**<br>CleverCoolingSolutions, UK | Faster client websites in HTML, CSS and JavaScript, and WordPress sites. | 2020 to 2022 |
 
