@@ -29,6 +29,7 @@ Most of my work is in the middle, with someone paying on a phone and an accounta
 
 ## Certificates
 
+- [Odoo Technical Diploma, LATAM educational program](certificates/odoo-technical-diploma-latam.pdf), December 2026, scored 96.51%
 - [Odoo 19 Functional](certificates/odoo-19-functional-certification.pdf), December 2026, scored 92.5%
 - [Odoo 18 Functional](certificates/odoo-18-functional-certification.pdf), December 2025
 - [Google Associate Android Developer](certificates/google-associate-android-developer-2255.pdf), June 2021 to June 2024
