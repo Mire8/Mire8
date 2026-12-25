@@ -10,6 +10,7 @@ Most of my work is in the middle, with someone paying on a phone and an accounta
 
 | | What I did | When |
 |---|---|---|
+| **[Baynetu](https://mire8.github.io/baynetu/)**<br>Kaldi Kreatives | A planner for social media posts, for shops and creators in Ethiopia. Telegram comes first, and the app speaks Amharic, Afaan Oromo, Tigrinya and English. It's written in Go, SvelteKit and Postgres. I'm still building it, but you can [try the demo](https://baynetu.onrender.com). | 2026 |
 | **[M-Pesa and Chapa in Odoo](https://mire8.github.io/payments/)**<br>Omotic PLC | Two payment modules in Python and XML. They check each payment, post it in Accounting and match it to the invoice or the order. | 2025 |
 | **[Tarik](https://mire8.github.io/tarik/)**<br>Twinkle PLC | A Flutter streaming app for series with episodes under ten minutes. I was CTO and wrote the app. | 2025 |
 | **[Odoo 18 for Ethiopia](https://mire8.github.io/odoo/)**<br>Twinkle PLC | Tax codes, invoices, commercial rules and moving the old databases over. | 2025 to 2026 |
